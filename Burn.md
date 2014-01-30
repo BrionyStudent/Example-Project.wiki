@@ -7,7 +7,7 @@ The page should be updated just before the new Scrum Master takes over (i.e. dur
 
 It is then the responsibility of the new Scrum Master to either accept or reject the job done by the previous Scrum Master.
 
-In the case of a rejection, this should be noted in the new Scrum Masters blog, and the new Scum Master should fix the problems.
+In the case of a rejection, the reason should be noted in the new Scrum Masters blog, and the new Scum Master should fix the problems.
 
 ---
 #####Sprint 1
