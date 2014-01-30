@@ -1,8 +1,16 @@
-Put all new User Stories here first and format like this
+Put all new User Stories here first and format as below.
+
+Any member of the team can add new stories to this page.
+
 ---
-* Story = As a (role), I want (something), so that (benefit)
+
+Story = As a (role), I want (something), so that (benefit)
 * Estimated Time = [1|2|4|8]hrs
-* Acceptance Criteria = What it needs to be accepted by the team
+* Acceptance Criteria 1 = How do we know the story is done?
+* Acceptance Criteria 2 = ...
+* etc...
 * Status = Pending
 
 ---
+
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
