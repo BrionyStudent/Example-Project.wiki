@@ -10,7 +10,7 @@ It is then the responsibility of the new Scrum Master to either accept or reject
 In the case of a rejection, the reason should be noted in the new Scrum Masters blog, and the new Scum Master should fix the problems.
 
 ---
-#####Sprint 1
+######Sprint 1
 * 120/120 <-- i.e. no work done, 120 hours of work remaining
 * 80/120
 * 40/120
