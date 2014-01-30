@@ -11,11 +11,13 @@ In the case of a rejection, the reason should be noted in the new Scrum Masters 
 
 ---
 ######Sprint 1
-* 120/120 <-- i.e. no work done, 120 hours of work remaining
+* 120/120 <-- i.e. no work done yet, 120 hours of work remaining
 * 80/120
 * 40/120
 * 0/120 <-- i.e. out of the original 120 hours, nothing is left to do for this sprint
+* if there is work left at the end of the sprint, this will need to be discussed at the retrospective*
 
+(*do not move in-completed stories before that)
 
 ######Sprint 2
 ...the same thing... 
