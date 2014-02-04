@@ -17,3 +17,6 @@ All updates to the wiki relating to the current week's work should be complete b
 
 ######Sprint 2
 ...the same thing... 
+* Week 0 - <-- initial estimate of work
+* Week 1 - <-- work remaining at end of 1st week
+* Week 3 - and so on...
