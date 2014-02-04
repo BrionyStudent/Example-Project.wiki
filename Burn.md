@@ -1,8 +1,7 @@
-This page should contain a list of values relating to the amount of hours left for each sprint.
+This page should contain a list of values relating to the amount of hours left for each sprint (no need to make a graph).
 
-
-There is no need to make a graph, and this page should be updated **weekly** (rather than daily as would be normal),<br>
-and this should be done just before the new Scrum Master takes over (i.e. during the Workshop).
+This page should be updated **weekly** by the Scrum Master (rather than daily as would be normal),<br>
+and this should be complete before the new Scrum Master takes over (i.e. during the Workshop).
 
 It is then the responsibility of the new Scrum Master to either accept or reject the job done by the previous Scrum Master.
 
