@@ -1,7 +1,7 @@
 This page should contain a historic list of **values** showing the **story hours** left for each sprint (no need to make a graph).
 
 The page should be updated **weekly** by the Scrum Master (rather than daily as would be normal),<br>
-and this should be complete before the new Scrum Master takes over (i.e. during the Workshop).
+with all updates complete before the new Scrum Master takes over (i.e. during the Workshop).
 
 It is then the responsibility of the new Scrum Master to either accept or reject the job done by the previous Scrum Master.
 
