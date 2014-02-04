@@ -5,9 +5,9 @@ The page should be updated **weekly** by the Scrum Master, rather than daily as 
 All updates to the wiki relating to the current week's work should be complete before the new Scrum Master takes over (i.e. during the Workshop). A this point it is the responsibility of the new Scrum Master to either accept or reject the maintenance of the entire wiki performed by the previous Scrum Master. In the case of a rejection, the reason should be noted in the new Scrum Masters blog, and the new Scum Master should fix all problems.
 
 ---
-######Sprint 1
+######Sprint 1 (obviously you need to replace with your own team's values!)
 
-* Week 0 - 120 <-- i.e. beginning of the sprint, no work done yet, 120 hours of work remaining (replace with your team's values!)
+* Week 0 - 120 <-- i.e. beginning of the sprint, no work done yet, 120 hours of work remaining
 * Week 1 - 80
 * Week 2 - 40
 * Week 3 - 0 <-- i.e. out of the initial 120 hours, nothing is left to do for this sprint
