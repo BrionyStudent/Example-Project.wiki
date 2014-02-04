@@ -7,7 +7,7 @@ All updates to the wiki relating to the current week's work should be complete b
 ---
 ######Sprint 1
 
-* Week 0 - 120 <-- i.e. beginning of the sprint, no work done yet, 120 hours of work remaining
+* Week 0 - 120 <-- i.e. beginning of the sprint, no work done yet, 120 hours of work remaining (use your values!)
 * Week 1 - 80
 * Week 2 - 40
 * Week 3 - 0 <-- i.e. out of the initial 120 hours, nothing is left to do for this sprint
