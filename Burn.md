@@ -1,11 +1,8 @@
 This page should contain a historic list of **values** showing the **story hours** left for each sprint (no need to make a graph).
 
-The page should be updated **weekly** by the Scrum Master (rather than daily as would be normal),<br>
-with all updates complete before the new Scrum Master takes over (i.e. during the Workshop).
+The page should be updated **weekly** by the Scrum Master (rather than daily as would be normal).
 
-It is then the responsibility of the new Scrum Master to either accept or reject the job done by the previous Scrum Master.
-
-In the case of a rejection, the reason should be noted in the new Scrum Masters blog, and the new Scum Master should fix the problems.
+All updates to the wiki relating to the current week's work should be complete before the new Scrum Master takes over (i.e. during the Workshop). A this point it is the responsibility of the new Scrum Master to either accept or reject the maintenance of the entire wiki performed by the previous Scrum Master. In the case of a rejection, the reason should be noted in the new Scrum Masters blog, and the new Scum Master should fix all problems.
 
 ---
 ######Sprint 1
