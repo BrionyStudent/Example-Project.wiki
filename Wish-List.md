@@ -9,7 +9,7 @@ First Story = As a (role), I want (something), so that (benefit)
 * Acceptance Criteria 1 = How do we know the story is done?
 * Acceptance Criteria 2 = ...
 * etc...
-* Status = [ToDo|<Who>|TestMe]
+* Status = [ToDo|&lt;Who&gt;|TestMe]
 
 ---
 
@@ -18,7 +18,7 @@ Second Story = As a (role), I want (something), so that (benefit)
 * Acceptance Criteria 1 = How do we know the story is done?
 * Acceptance Criteria 2 = ...
 * etc...
-* Status = [ToDo|<Who>|TestMe]
+* Status = [ToDo|&lt;Who&gt;|TestMe]
 
 ---
 
