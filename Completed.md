@@ -1,6 +1,6 @@
-User Stories from any sprint go below once approved by the group
+User Stories from any sprint go below once their status is 'accepted'
 
-(i.e. it has been agreed that it can be considered 'Done').
+(i.e. the group has been agreed that it can be considered 'Done').
 
 Only the Scrum Master should edit this page.
 
