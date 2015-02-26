@@ -1,4 +1,4 @@
-User Stories for the third sprint go below (copied from the Wish List).
+User Stories for the third sprint go below (moved from the Wish List).
 
 Only the Scrum Master should edit this page.
 
