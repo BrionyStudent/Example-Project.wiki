@@ -1,10 +1,12 @@
-Put all new User Stories here first and format as below.
+Put all new User Stories here first and format as below.  
+Any member of the team can add new stories to this page.  
 
-Any member of the team can add new stories to this page.
+The highest priority User Stories should be broken down by the team into Ready Stories (<8 hrs).  
+The highest priority Ready Stories should be moved into the current Sprint.  
 
 ---
 
-First Story = As a (role), I want (something), so that (benefit)
+User Story = As a (role), I want (something), so that (benefit)
 * Estimated Time = [?|Epic|1|2|4|8]hrs
 * Acceptance Criteria 1 = How do we know the story is done?
 * Acceptance Criteria 2 = ...
@@ -13,7 +15,7 @@ First Story = As a (role), I want (something), so that (benefit)
 
 ---
 
-Second Story = As a (role), I want (something), so that (benefit)
+Ready Story = As a (role), I want (something), so that (benefit)
 * Estimated Time = [1|2|4|8]hrs
 * Acceptance Criteria 1 = How do we know the story is done?
 * Acceptance Criteria 2 = ...
