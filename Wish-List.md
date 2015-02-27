@@ -6,7 +6,7 @@ The highest priority User Stories should be broken down by the team into Ready S
 The highest priority Ready Stories should be moved into the current Sprint^  
 (filling the available time, i.e. 3 weeks * 8 hours * number of people).  
 **^N.B. It is important this is done before any development work commences**  
-**(so the burn to be calculated) but it should not overly cut into development time.**
+**(so the burn can be calculated) but it should not overly cut into development time.**
 
 ---
 
