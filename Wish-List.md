@@ -3,9 +3,9 @@ Any member of the team can add new stories to this page.
 
 The highest priority User Stories should be broken down by the team into Ready Stories  
 (that must be 8 hrs or less).  
-The highest priority Ready Stories should be moved into the current Sprint  
+The highest priority Ready Stories should be moved into the current Sprint^  
 (filling the available time, i.e. 3 weeks * 8 hours * number of people).  
-**N.B. It is important this is done before any development work commences!**
+**^N.B. It is important this is done before any development work commences!**
 
 ---
 
